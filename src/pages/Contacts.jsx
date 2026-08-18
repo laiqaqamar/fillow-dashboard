@@ -3,41 +3,35 @@ import { Mail, Phone } from "lucide-react";
 
 const contacts = [
   {
-    name: "Archie Parker",
+    name: "raja rafay",
     role: "Product Designer",
-    email: "archie@fillow.com",
+    email: "rafay@fillow.com",
     phone: "+1 555-0142",
   },
   {
-    name: "Alfie Mason",
+    name: "Afia ali",
     role: "Backend Developer",
-    email: "alfie@fillow.com",
+    email: "afiae@fillow.com",
     phone: "+1 555-0198",
   },
   {
-    name: "Charlie Kane",
+    name: "Ch konain",
     role: "Project Manager",
-    email: "charlie@fillow.com",
+    email: "konain@fillow.com",
     phone: "+1 555-0176",
   },
   {
-    name: "Athan Jacoby",
+    name: "Ahan panday",
     role: "Frontend Developer",
-    email: "athan@fillow.com",
+    email: "ahan@fillow.com",
     phone: "+1 555-0134",
   },
   {
-    name: "Bashid Samim",
+    name: "laiqa qamar",
     role: "UI/UX Designer",
-    email: "bashid@fillow.com",
+    email: "laiqa@fillow.com",
     phone: "+1 555-0187",
-  },
-  {
-    name: "Maren Rosser",
-    role: "QA Engineer",
-    email: "maren@fillow.com",
-    phone: "+1 555-0165",
-  },
+  }
 ];
 
 export default function Contacts() {
